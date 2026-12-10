@@ -197,3 +197,4 @@ Karena memakai `random_state=42`, hasil pembagian data akan sama. Akurasi bisa s
   jadi ulasan positif yang panjang dan detail kadang lebih sulit ditebak.
 - **Hanya 2 kelas.** Ulasan netral (bintang 2–4 tidak dipakai) tetap akan dipaksa masuk positif atau negatif.
 - **Sarkasme** ("mantap, buffering terus 👍") masih sulit dideteksi.
+"# sentimen_vidio" 
